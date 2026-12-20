@@ -109,7 +109,7 @@ assets/photos.js จับคู่ภาพตั้งต้นกับรห
 1. แตก ZIP แล้วเข้าโฟลเดอร์ chonburi-travel-40-photos
 2. เปิด Code → Add file → Upload files
 3. ลากไฟล์และโฟลเดอร์ทั้งหมดข้างในไปวาง โดยเฉพาะ assets/images ต้องติดไปทั้งโฟลเดอร์
-4. กด Commit changes รอเผยแพร่ เปิด [https://phinkan1803-hash.github.io/Chonburitravel/](https://boyngaijrwp-hub.github.io/-Chonburi-Travel/) แล้วกด Ctrl+F5
+4. กด Commit changes รอเผยแพร่ เปิด (https://boyngaijrwp-hub.github.io/-Chonburi-Travel/) แล้วกด Ctrl+F5
 5. ไม่ต้องสร้าง repository ใหม่หรือตั้งค่า Pages ใหม่
 
 ภาพปรากฏทั้งการ์ดรายการและหน้ารายละเอียด ข้อมูล 40 ที่และการค้นหายังคงเดิม ภาพจริง 40 ไฟล์อยู่ใน assets/images และจับคู่รหัสสถานที่ใน assets/photos.js
